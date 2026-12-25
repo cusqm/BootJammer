@@ -42,10 +42,10 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 
 | Part |
 |---|---|
-| ESP32-C3 SuperMini
-| nRF24L01+ **PA+LNA** module
-| SSD1306 0.96" I2C OLED
-| 4x tactile buttons
+| ESP32-C3 SuperMini|
+| nRF24L01+ **PA+LNA** module|
+| SSD1306 0.96" I2C OLED|
+| 4x tactile buttons|
 | 2.4 GHz antenna |
 ---
 
