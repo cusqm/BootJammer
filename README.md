@@ -14,9 +14,6 @@ Bluetooth jammer using esp32-c3-supermini
 ![UI](https://img.shields.io/badge/UI-SSD1306%20128x64-success?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)
 
-Weighted hop tables, constant-carrier and packet-flood engines, and a 100% duty cycle.
-Built to be small, loud, and unpleasant to anything on 2.4 GHz.
-
 </div>
 
 ---
@@ -101,5 +98,3 @@ The bulk capacitor is not optional. A PA+LNA module draws ~115 mA in bursts; the
 | DOWN | GPIO 3 |
 | SELECT | GPIO 7 |
 | BACK | GPIO 10 |
-
-All four buttons switch to GND and use the internal pull-up.
