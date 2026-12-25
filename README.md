@@ -10,9 +10,6 @@
 ![UI](https://img.shields.io/badge/UI-SSD1306%20128x64-success?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)
 
-Weighted hop tables, constant-carrier and packet-flood engines, and a 100% duty cycle.
-Built to be small, loud, and unpleasant to anything on 2.4 GHz.
-
 </div>
 
 ---
@@ -34,22 +31,16 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | **Drone Brute** | Constant carrier | Full band, uniform random | 100 µs |
 | **Splatter** | Constant carrier | Full band, deliberately below PLL settle | 32 µs |
 
-**BT Brute** parks the entire hop table on the three advertising channels. With only three channels the duty per channel is a flat 33%, so burst length is the only remaining variable — 180 µs is longer than a BLE access address at 1 Mbps, which means any advertising packet starting inside a burst is destroyed.
-
-**Splatter** hops faster than the synthesiser can settle. The carrier never fully stabilises, so it smears across a wider slice of spectrum at the cost of peak power density. Use it when you don't know what's out there.
-
----
-a
 ## Hardware
 
 | Part | Notes |
 |---|---|
-| ESP32-C3 SuperMini | Any variant with the pins below broken out |
-| nRF24L01+ **PA+LNA** module | Non-PA modules work but are dramatically weaker |
-| SSD1306 0.96" I2C OLED | 128x64, address `0x3C` |
-| 4x tactile buttons | Momentary, to GND |
-| 100 µF electrolytic + 100 nF ceramic | Across the radio's VCC/GND, **leads under 10 mm** |
-| 2.4 GHz antenna | 5-9 dBi beats the stock 2 dBi whip |
+| ESP32-C3 SuperMini |
+| nRF24L01+ **PA+LNA** module |
+| SSD1306 0.96" I2C OLED |
+| 4x tactile buttons |
+| 100 µF electrolytic + 100 nF ceramic |
+| 2.4 GHz antenna |
 
 ## Wiring
 
