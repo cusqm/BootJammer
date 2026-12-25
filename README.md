@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="2160" height="2314" alt="jammer" src="https://github.com/user-attachments/assets/17aada1f-5d4b-4c26-a869-4afbb30e1e70" />
+<img width="1000" height="1000" alt="jammer" src="https://github.com/user-attachments/assets/17aada1f-5d4b-4c26-a869-4afbb30e1e70" />
 
 
 
