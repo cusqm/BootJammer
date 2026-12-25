@@ -33,7 +33,7 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 
 ## Hardware
 
-| Part ||
+| Part |
 |---|---|
 | ESP32-C3 SuperMini 
 | nRF24L01+ **PA+LNA** module 
