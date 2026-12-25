@@ -55,7 +55,7 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | VCC | 3V3 |
 | GND | GND |
 
---
+---
 
 | SSD1306 | ESP32-C3 |
 |---|---|
