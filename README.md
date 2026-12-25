@@ -21,23 +21,6 @@ BootJammer is a firmware for the ESP32-C3 SuperMini that drives a single nRF24L0
 
 Rather than sweeping the whole band blindly, it uses **weighted channel tables**: roughly 70-75% of every dwell is concentrated on the channels that actually carry traffic (BLE advertising channels 37/38/39, WiFi channels 1/6/11), with the remainder spent across the surrounding band. Two engines are available — a raw constant carrier for maximum duty on a narrow slice, and a 32-byte packet flood that spreads modulated energy across a whole channel.
 
-> A single nRF24 is one transmitter on one channel at a time. This is a real jammer, not a spectrum blanket. See [Reality check](#reality-check) before expecting miracles.
-
----
-
-## Features
-
-- **Four attack modes** with different channel strategies and burst lengths
-- **Weighted hopping** biased toward BLE advertising and WiFi center channels
-- **Constant-carrier engine** — unmodulated CW, 100% duty, no inter-packet gaps
-- **Packet-flood engine** — random 32-byte Shockburst payloads at 2 Mbps, CRC and ACK disabled
-- **Zero display traffic while jamming** — the OLED is drawn once on entry, then only the onboard LED moves
-- **Direct register channel writes** — one SPI transaction per hop instead of a read-modify-write
-- **Eased scrolling menu** with sliding highlight, clipped rows and scrollbar
-- **Polarity-aware button layer** — auto-calibrates each input at boot, works with pull-up or pull-down wiring
-- **Radio self-test** with chip detection and PA/LNA verification
-- **Boots in ~1 s** to an armed menu
-
 ---
 
 ## Modes
@@ -63,10 +46,7 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | nRF24L01+ **PA+LNA** module | Non-PA modules work but are dramatically weaker |
 | SSD1306 0.96" I2C OLED | 128x64, address `0x3C` |
 | 4x tactile buttons | Momentary, to GND |
-| 100 µF electrolytic + 100 nF ceramic | Across the radio's VCC/GND, **leads under 10 mm** |
 | 2.4 GHz antenna | 5-9 dBi beats the stock 2 dBi whip |
-
-The bulk capacitor is not optional. A PA+LNA module draws ~115 mA in bursts; the SuperMini's LDO sags and the module browns out or silently drops to low power without it.
 
 ---
 
