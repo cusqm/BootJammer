@@ -6,8 +6,6 @@
 
 ![Platform](https://img.shields.io/badge/platform-ESP32--C3-informational?style=flat-square&color=1f6feb)
 ![Radio](https://img.shields.io/badge/radio-nRF24L01%2B%20PA%2BLNA-important?style=flat-square&color=8957e5)
-![Band](https://img.shields.io/badge/band-2.400--2.525%20GHz-critical?style=flat-square)
-![UI](https://img.shields.io/badge/UI-SSD1306%20128x64-success?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)
 
 </div>
@@ -60,6 +58,18 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | DOWN | GPIO 3 |
 | SELECT | GPIO 7 |
 | BACK | GPIO 10 |
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
