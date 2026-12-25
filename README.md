@@ -18,6 +18,10 @@ BootJammer is a firmware for the ESP32-C3 SuperMini that drives a single nRF24L0
 
 Rather than sweeping the whole band blindly, it uses **weighted channel tables**: roughly 70-75% of every dwell is concentrated on the channels that actually carry traffic (BLE advertising channels 37/38/39, WiFi channels 1/6/11), with the remainder spent across the surrounding band. Two engines are available — a raw constant carrier for maximum duty on a narrow slice, and a 32-byte packet flood that spreads modulated energy across a whole channel.
 
+## Code
+
+[BootJammer.ino](BootJammer.ino)
+
 ## Hardware
 
 | Part |
@@ -60,12 +64,6 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | BACK | GPIO 10 |
 
 
-
-
-
-### Source Code
-
-[📂 BootJammer.ino](BootJammer.ino)
 
 
 
