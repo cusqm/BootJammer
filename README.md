@@ -20,17 +20,6 @@ BootJammer is a firmware for the ESP32-C3 SuperMini that drives a single nRF24L0
 
 Rather than sweeping the whole band blindly, it uses **weighted channel tables**: roughly 70-75% of every dwell is concentrated on the channels that actually carry traffic (BLE advertising channels 37/38/39, WiFi channels 1/6/11), with the remainder spent across the surrounding band. Two engines are available — a raw constant carrier for maximum duty on a narrow slice, and a 32-byte packet flood that spreads modulated energy across a whole channel.
 
----
-
-## Modes
-
-| Mode | Engine | Channel strategy | Dwell |
-|---|---|---|---|
-| **BT Brute** | Constant carrier | BLE advertising trio only (2402 / 2426 / 2442 MHz) | 180 µs |
-| **Wifi Brute** | Packet flood | 75% weighted on WiFi 1 / 6 / 11 centers | 3 packets + 20-60 µs |
-| **Drone Brute** | Constant carrier | Full band, uniform random | 100 µs |
-| **Splatter** | Constant carrier | Full band, deliberately below PLL settle | 32 µs |
-
 ## Hardware
 
 | Part |
