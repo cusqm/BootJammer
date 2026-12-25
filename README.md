@@ -23,7 +23,6 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 ## Hardware
 
 | Part |
-|---|
 | ESP32-C3 SuperMini
 | nRF24L01+ **PA+LNA** module
 | SSD1306 0.96" I2C OLED
