@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # BootJammer
@@ -10,6 +9,9 @@
 ![Band](https://img.shields.io/badge/band-2.400--2.525%20GHz-critical?style=flat-square)
 ![UI](https://img.shields.io/badge/UI-SSD1306%20128x64-success?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)
+
+Weighted hop tables, constant-carrier and packet-flood engines, and a 100% duty cycle.
+Built to be small, loud, and unpleasant to anything on 2.4 GHz.
 
 </div>
 
@@ -37,17 +39,17 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 **Splatter** hops faster than the synthesiser can settle. The carrier never fully stabilises, so it smears across a wider slice of spectrum at the cost of peak power density. Use it when you don't know what's out there.
 
 ---
-
+a
 ## Hardware
 
-| Part |
+| Part | Notes |
 |---|---|
-| ESP32-C3 SuperMini|
-| nRF24L01+ **PA+LNA** module|
-| SSD1306 0.96" I2C OLED|
-| 4x tactile buttons|
-| 2.4 GHz antenna |
----
+| ESP32-C3 SuperMini | Any variant with the pins below broken out |
+| nRF24L01+ **PA+LNA** module | Non-PA modules work but are dramatically weaker |
+| SSD1306 0.96" I2C OLED | 128x64, address `0x3C` |
+| 4x tactile buttons | Momentary, to GND |
+| 100 µF electrolytic + 100 nF ceramic | Across the radio's VCC/GND, **leads under 10 mm** |
+| 2.4 GHz antenna | 5-9 dBi beats the stock 2 dBi whip |
 
 ## Wiring
 
