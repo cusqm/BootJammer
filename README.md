@@ -1,9 +1,5 @@
 <div align="center">
 
-<img width="1000" height="1000" alt="jammer" src="https://github.com/user-attachments/assets/17aada1f-5d4b-4c26-a869-4afbb30e1e70" />
-
-
-
 # BootJammer
 
 ### A pocket 2.4 GHz brute-force jammer on an ESP32-C3 SuperMini
@@ -11,6 +7,11 @@
 ![Platform](https://img.shields.io/badge/platform-ESP32--C3-informational?style=flat-square&color=1f6feb)
 ![Radio](https://img.shields.io/badge/radio-nRF24L01%2B%20PA%2BLNA-important?style=flat-square&color=8957e5)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)
+
+
+
+<img width="350" height="350" alt="jammer" src="https://github.com/user-attachments/assets/17aada1f-5d4b-4c26-a869-4afbb30e1e70" />
+
 
 </div>
 
