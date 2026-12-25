@@ -40,14 +40,13 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 
 ## Hardware
 
-| Part | Notes |
+| Part |
 |---|---|
-| ESP32-C3 SuperMini | Any variant with the pins below broken out |
-| nRF24L01+ **PA+LNA** module | Non-PA modules work but are dramatically weaker |
-| SSD1306 0.96" I2C OLED | 128x64, address `0x3C` |
-| 4x tactile buttons | Momentary, to GND |
-| 2.4 GHz antenna | 5-9 dBi beats the stock 2 dBi whip |
-
+| ESP32-C3 SuperMini
+| nRF24L01+ **PA+LNA** module
+| SSD1306 0.96" I2C OLED
+| 4x tactile buttons
+| 2.4 GHz antenna |
 ---
 
 ## Wiring
