@@ -52,7 +52,7 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | CSN | GPIO 21 |
 | VCC | 3V3 |
 | GND | GND |
-------------------------------
+--
 | SSD1306 | ESP32-C3 |
 |---|---|
 | SDA | GPIO 0 |
@@ -60,7 +60,7 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | VCC | 3V3 |
 | GND | GND |
 
-------------------------------
+--
 | Button | ESP32-C3 |
 |---|---|
 | UP | GPIO 2 |
