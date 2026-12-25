@@ -41,6 +41,8 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | 4x tactile buttons
 | 2.4 GHz antenna
 
+--
+
 ## Wiring
 
 | nRF24L01+ | ESP32-C3 |
@@ -52,7 +54,9 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | CSN | GPIO 21 |
 | VCC | 3V3 |
 | GND | GND |
+
 --
+
 | SSD1306 | ESP32-C3 |
 |---|---|
 | SDA | GPIO 0 |
@@ -61,6 +65,7 @@ Rather than sweeping the whole band blindly, it uses **weighted channel tables**
 | GND | GND |
 
 --
+
 | Button | ESP32-C3 |
 |---|---|
 | UP | GPIO 2 |
