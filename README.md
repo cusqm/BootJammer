@@ -12,6 +12,8 @@
 
 ---
 
+<img width="350" height="350" alt="jammer" src="https://github.com/user-attachments/assets/17aada1f-5d4b-4c26-a869-4afbb30e1e70" />
+
 ## Overview
 
 BootJammer is a firmware for the ESP32-C3 SuperMini that drives a single nRF24L01+PA+LNA module as a 2.4 GHz denial-of-service tool against BLE, WiFi and drone links. It runs entirely standalone — no phone, no laptop, no companion app — and is operated with four tactile buttons and a 128x64 OLED.
